@@ -1,3 +1,5 @@
+#Product Vision Board
+
 Is a service for Emprises and litle merchants who have to follow their economy process. It is called KontaGo and is a web aplication that provides order and easy management unlike complex POS (Point Of Sale), our system uses a simple environment with filters to improve efficiency in search and follow up.
 
 
