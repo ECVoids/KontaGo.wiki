@@ -1,6 +1,6 @@
 # Requirements Prioritization
 ## Technique used for the Prioritization: MoSCoW
-We organized our project's 20 features, defined in the product vision board, using the technique mentioned before. Also, we divided them in the four sprints planned in the subject for the project's development.
+We organized our project's 20 functional features, defined in the product vision board, using the technique mentioned before. Also, we divided them in the four sprints planned in the subject for the project's development.
 
 
 
