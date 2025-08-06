@@ -4,7 +4,7 @@ We organized our project's 20 features, defined in the product vision board, usi
 
 
 
-<img width="1128" height="611" alt="image" src="https://github.com/user-attachments/assets/f33b0d1e-8315-4197-9f65-c68c99a737cf" />
+<img width="1252" height="504" alt="image" src="https://github.com/user-attachments/assets/4b6daf6a-6b50-47a4-9b8f-8ac49145efa2" />
 
 
 ### Excel Link: [Click aqui](https://docs.google.com/spreadsheets/d/1rEatEG2iT1P8_i7LZQCWdSv5bsgFgOMblru5Yrva_DI/edit?usp=sharing)
