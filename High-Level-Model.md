@@ -1,4 +1,4 @@
-# HighLevel Model
+# High Level Model
 
 
 ![Agregar un subtítulo](https://github.com/user-attachments/assets/b44c61a1-6220-4061-b2c2-92152cf32414)
