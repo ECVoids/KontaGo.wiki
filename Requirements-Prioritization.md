@@ -4,7 +4,7 @@ We organized our project's 20 functional features, defined in the product vision
 
 
 
-<img width="1263" height="505" alt="image" src="https://github.com/user-attachments/assets/b2e4cc35-9b3e-455a-a570-2b2ca3d766d0" />
+<img width="1258" height="503" alt="image" src="https://github.com/user-attachments/assets/e6d206d8-d4d4-4019-b481-33ceb8eb6452" />
 
 
 ### Excel Link: [Click aqui](https://docs.google.com/spreadsheets/d/1rEatEG2iT1P8_i7LZQCWdSv5bsgFgOMblru5Yrva_DI/edit?usp=sharing)
