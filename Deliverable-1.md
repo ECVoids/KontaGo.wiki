@@ -42,3 +42,6 @@
 - **DCR-02**: The system shall be developed with Python and Django.
 - **DCR-03**: The system should use open-source software to avoid license costs.
 
+## 4. Video
+
+## 5. Project management
