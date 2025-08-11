@@ -129,6 +129,16 @@ c) Special packaging instructions
 -No proprietary or export-restricted software is included, ensuring compliance with DCR-03.  
 -Initial loading scripts for database setup will be included in /scripts/init_db.py.  
 
+We also identified research studies showing that food often sustains damage at various stages of the supply chain. This is frequently due to ineffective or inefficient product management. Several of these studies, among others, delve into and analyze this issue in depth:
+
+F. Sgarbossa, A. Romsdal, O. E. Oluyisola y J. O. Strandhagen, «Chapter 16 - Digitalization in production and warehousing in food supply chains» of The Digital Supply Chain, Elsevier, 2022, pp. 273-287.
+
+H. Trollman, F. Bader, Y. Luo, G. Garcia-Garcia, S. Jagtap, C. Parra-López, J. Colwill y F. Trollman, «Chapter 4 - Food Safety 4.0» de Food Industry 4.0, Academic Press, 2024, pp. 61-81.
+
+K. Liljestrand, «Logistics solutions for reducing food waste» de International Journal of Physical Distribution & Logistics Management, Emerald Publishing Limited, 2017, pp. 318-339.
+
+S. Macnaughton, M. Barthel y J. Parfitt, Food waste within food supply chains: quantification and potential for change to 2050, The Royal Society, 2010.
+
 ## 3. Specific requirements
 ### 3.1. Functions
 - **FR-01**: If a new user wants to access the system, the system shall allow the user to register by providing an username, and password
