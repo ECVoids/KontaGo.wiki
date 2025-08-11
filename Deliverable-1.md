@@ -181,3 +181,17 @@ S. Macnaughton, M. Barthel y J. Parfitt, Food waste within food supply chains: q
 ## 4. Video
 
 ## 5. Project management
+
+a). What should we continue to do (best practices)?   
+•	Maintain the practice of testing features locally before pushing to the repository.  
+•	Continue following the defined Django architecture (apps separation, models, views, templates) to keep the codebase organized.  
+•	Keep holding short daily/weekly syncs to ensure everyone is aligned with the sprint goals.  
+______________
+2. What should we start doing (process improvements)?
+•	Implement automated testing for critical features (e.g., product stock updates, login, and registration).  
+•	Begin using feature branches for each new functionality to avoid merge conflicts.  
+•	Add more detailed documentation in the README.md to help onboard new contributors faster.  
+______________
+3. What should we stop doing (process problems and bottlenecks)?  
+•	Avoid leaving tasks halfway without updating their status in the sprint board.  
+•	Avoid long unproductive meetings — focus on short, goal-oriented discussions.  
