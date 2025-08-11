@@ -186,18 +186,23 @@ We also identified research studies showing that food often sustains damage at v
 
 ## 5. Project management
 ### Weekly 4:[ Click here](https://youtube.com/shorts/5MDiAAi4Gno?si=s9jOUyA_PycQLJEm)
-### Report Retrospective
 
-a). What should we continue to do (best practices)?   
-•	Maintain the practice of testing features locally before pushing to the repository.  
-•	Continue following the defined Django architecture (apps separation, models, views, templates) to keep the codebase organized.  
-•	Keep holding short daily/weekly syncs to ensure everyone is aligned with the sprint goals.  
-______________
-2. What should we start doing (process improvements)?
-•	Implement automated testing for critical features (e.g., product stock updates, login, and registration).  
-•	Begin using feature branches for each new functionality to avoid merge conflicts.  
-•	Add more detailed documentation in the README.md to help onboard new contributors faster.  
-______________
-3. What should we stop doing (process problems and bottlenecks)?  
-•	Avoid leaving tasks halfway without updating their status in the sprint board.  
-•	Avoid long unproductive meetings — focus on short, goal-oriented discussions.  
+### Report Retrospective
+#### a) What should we continue to do (best practices)?
+- Maintain the practice of testing features locally before pushing to the repository.  
+- Continue following the defined Django architecture (**apps separation, models, views, templates**) to keep the codebase organized.  
+- Keep holding short daily/weekly syncs to ensure everyone is aligned with the sprint goals.  
+
+---
+
+#### 2. What should we start doing (process improvements)?
+- Implement automated testing for critical features (e.g., product stock updates, login, and registration).  
+- Begin using feature branches for each new functionality to avoid merge conflicts.  
+- Add more detailed documentation in the **README.md** to help onboard new contributors faster.  
+
+---
+
+#### 3. What should we stop doing (process problems and bottlenecks)?
+- Avoid leaving tasks halfway without updating their status in the sprint board.  
+- Avoid long unproductive meetings — focus on short, goal-oriented discussions.  
+ 
