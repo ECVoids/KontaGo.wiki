@@ -110,34 +110,38 @@ k) **Physical/mental considerations:**
 
 ## 2. References
 
-a) Supporting or background information:
+#### a) Supporting or background information:
 This project aims to address the complexity of traditional POS systems by offering a streamlined and AI-assisted inventory management tool. The solution is particularly relevant for small businesses and local merchants who require:
 
--Low learning curve.  
--Real-time stock tracking.  
--AI recommendations for stock, pricing, and sales strategies.  
+- **Low learning curve**  
+- **Real-time stock tracking**  
+- **AI recommendations** for stock, pricing, and sales strategies  
+
 The idea is supported by studies showing that over 60% of small businesses avoid POS adoption due to cost and complexity (Source: Small Business Trends, 2023).
 
-b) Problem to be solved by the software
+---
+
+#### b) Problem to be solved by the software
 Small and medium-sized merchants often lack affordable and simple tools to track inventory and sales. Manual management increases the risk of stock errors, expired products, and lost sales opportunities. This system will simplify these tasks while leveraging AI for better decision-making.
 
-c) Special packaging instructions
+---
 
--The codebase must be delivered in a single GitHub repository in compliance with DCR-01.  
--The Django project will be packaged with all dependencies listed in a requirements.txt file.  
--For deployment, a Docker container will be provided with environment variables for database credentials and security keys.  
--No proprietary or export-restricted software is included, ensuring compliance with DCR-03.  
--Initial loading scripts for database setup will be included in /scripts/init_db.py.  
+#### c) Special packaging instructions
+- The codebase must be delivered in a single GitHub repository in compliance with **DCR-01**.  
+- The Django project will be packaged with all dependencies listed in a **requirements.txt** file.  
+- For deployment, a **Docker container** will be provided with environment variables for database credentials and security keys.  
+- No proprietary or export-restricted software is included, ensuring compliance with **DCR-03**.  
+- Initial loading scripts for database setup will be included in `/scripts/init_db.py`.  
+
+---
 
 We also identified research studies showing that food often sustains damage at various stages of the supply chain. This is frequently due to ineffective or inefficient product management. Several of these studies, among others, delve into and analyze this issue in depth:
 
-F. Sgarbossa, A. Romsdal, O. E. Oluyisola y J. O. Strandhagen, «Chapter 16 - Digitalization in production and warehousing in food supply chains» of The Digital Supply Chain, Elsevier, 2022, pp. 273-287.
+- **F. Sgarbossa, A. Romsdal, O. E. Oluyisola y J. O. Strandhagen**, «Chapter 16 - Digitalization in production and warehousing in food supply chains» of *The Digital Supply Chain*, Elsevier, 2022, pp. 273-287.  
+- **H. Trollman, F. Bader, Y. Luo, G. Garcia-Garcia, S. Jagtap, C. Parra-López, J. Colwill y F. Trollman**, «Chapter 4 - Food Safety 4.0» de *Food Industry 4.0*, Academic Press, 2024, pp. 61-81.  
+- **K. Liljestrand**, «Logistics solutions for reducing food waste» de *International Journal of Physical Distribution & Logistics Management*, Emerald Publishing Limited, 2017, pp. 318-339.  
+- **S. Macnaughton, M. Barthel y J. Parfitt**, *Food waste within food supply chains: quantification and potential for change to 2050*, The Royal Society, 2010.  
 
-H. Trollman, F. Bader, Y. Luo, G. Garcia-Garcia, S. Jagtap, C. Parra-López, J. Colwill y F. Trollman, «Chapter 4 - Food Safety 4.0» de Food Industry 4.0, Academic Press, 2024, pp. 61-81.
-
-K. Liljestrand, «Logistics solutions for reducing food waste» de International Journal of Physical Distribution & Logistics Management, Emerald Publishing Limited, 2017, pp. 318-339.
-
-S. Macnaughton, M. Barthel y J. Parfitt, Food waste within food supply chains: quantification and potential for change to 2050, The Royal Society, 2010.
 
 ## 3. Specific requirements
 ### 3.1. Functions
