@@ -205,4 +205,8 @@ We also identified research studies showing that food often sustains damage at v
 #### 3. What should we stop doing (process problems and bottlenecks)?
 - Avoid leaving tasks halfway without updating their status in the sprint board.  
 - Avoid long unproductive meetings — focus on short, goal-oriented discussions.  
+
+---
+
+The class assignments are up to date in the wiki and can be found in the Homeworks section. Likewise, the details of the weekly meetings, including each member’s responses, are available in the Weeklys section of the wiki.
  
