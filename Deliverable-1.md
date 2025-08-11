@@ -1,81 +1,111 @@
 # Deliverable 1: Project definition and Software Requirements Specification
 ## 1. Introduction
+
 ### 1.1. Product Perspective
-**General Overview:**
+
+**General Overview:**  
 KontaGo is a standalone web application designed for small merchants and entrepreneurs who need a simple way to manage sales, inventory, and finances. While it can operate independently, it can also integrate with external systems such as payment gateways, accounting software, or electronic invoicing modules.
 
-**Relationship to Larger System:**
-In a broader ecosystem, KontaGo can be part of a business management environment that includes:
--Electronic invoicing system 
--Payment gateways 
--E-commerce platforms 
+**Relationship to Larger System:**  
+In a broader ecosystem, KontaGo can be part of a business management environment that includes:  
+- Electronic invoicing system  
+- Payment gateways  
+- E-commerce platforms  
 
 **Interfaces:**
-a) System interfaces:
-•	API REST integration with payment gateways and electronic invoicing systems.
-b) User interfaces:
-•	Responsive web interface accessible from PC and mobile.
-•	Simple and intuitive design with clear menus and smart filters.
-c) Hardware interfaces:
-•	Compatible with standard PCs, mobile devices, and USB/Bluetooth barcode scanners.
-d) Software interfaces:
-•	Compatible with modern browsers 
-•	Integrable with accounting software via API.
-e) Communications interfaces:
-•	HTTPS protocol for secure communication.
-•	JWT-based authentication.
-f) Memory:
-•	Minimal consumption and cloud-based storage.
-g) Operations:
-•	24/7 operation with scheduled maintenance windows.
-h) Site adaptation requirements:
-•	Initial configuration for language, currency, and tax rate.
 
-### 1.2.Product functions
-The system will provide:
-•	Inventory management with creation, editing, and deactivation of products.
-•	Sales recording and tracking.
-•	Automatic stock update after each sale.
-•	Financial and sales report generation.
-•	Notifications when stock reaches the defined minimum level.
-•	Smart filters for searching by category, name, or stock.
-•	Dashboard with key performance indicators (total sales, low-stock items, etc.).
-•	Expense tracking with category classification.
-•	Supplier management and product association.
+a) **System interfaces:**
+- API REST integration with payment gateways and electronic invoicing systems.
 
-### 1.3. User characteristics
-•	**Small merchants and entrepreneurs:**
-o	Education level: varies, mostly secondary or technical.
-o	Technical expertise: low to médium.
-o	Require simple interfaces and usage guidance.
-•	**Business administrators:**
-o	Education level: technical or university degree.
-o	Technical expertise: medium (frequent use of spreadsheets and mobile apps).
+b) **User interfaces:**
+- Responsive web interface accessible from PC and mobile.
+- Simple and intuitive design with clear menus and smart filters.
+
+c) **Hardware interfaces:**
+- Compatible with standard PCs, mobile devices, and USB/Bluetooth barcode scanners.
+
+d) **Software interfaces:**
+- Compatible with modern browsers.
+- Integrable with accounting software via API.
+
+e) **Communications interfaces:**
+- HTTPS protocol for secure communication.
+- JWT-based authentication.
+
+f) **Memory:**
+- Minimal consumption and cloud-based storage.
+
+g) **Operations:**
+- 24/7 operation with scheduled maintenance windows.
+
+h) **Site adaptation requirements:**
+- Initial configuration for language, currency, and tax rate.
+
+---
+
+### 1.2. Product Functions
+
+The system will provide:  
+- Inventory management with creation, editing, and deactivation of products.  
+- Sales recording and tracking.  
+- Automatic stock update after each sale.  
+- Financial and sales report generation.  
+- Notifications when stock reaches the defined minimum level.  
+- Smart filters for searching by category, name, or stock.  
+- Dashboard with key performance indicators (total sales, low-stock items, etc.).  
+- Expense tracking with category classification.  
+- Supplier management and product association.  
+
+---
+
+### 1.3. User Characteristics
+
+- **Small merchants and entrepreneurs:**  
+  - Education level: varies, mostly secondary or technical.  
+  - Technical expertise: low to medium.  
+  - Require simple interfaces and usage guidance.
+
+- **Business administrators:**  
+  - Education level: technical or university degree.  
+  - Technical expertise: medium (frequent use of spreadsheets and mobile apps).  
+
+---
 
 ### 1.4. Limitations
-a) Regulatory policies:
-•	Compliance with local tax regulations.
-b) Hardware limitations:
-•	Requires internet connection and devices compatible with modern browsers.
-c) Interfaces to other applications:
-•	Integration with accounting or invoicing software depends on public APIs.
-d) Parallel operation:
-•	Supports multiple concurrent users in real time.
-e) Audit functions:
-•	Immutable logging of transactions and inventory changes.
-f) Control functions:
-•	Roles and permissions to restrict access to certain features.
-g) Signal handshake protocols:
-•	Not applicable, since no low-level physical communication protocols are used.
-h) Quality requirements:
-•	Minimum availability of 99%.
-•	User action response time < 2 seconds.
-i) Criticality of the application:
-•	Medium: affects business decisions but does not involve life-threatening risks.
-j) Safety and security considerations:
-•	HTTPS usage, encrypted passwords, and daily backups.
-k) Physical/mental considerations:
-•	Accessible interface, readable colors, and intuitive navigation to prevent visual and cognitive fatigue.
+
+a) **Regulatory policies:**  
+- Compliance with local tax regulations.
+
+b) **Hardware limitations:**  
+- Requires internet connection and devices compatible with modern browsers.
+
+c) **Interfaces to other applications:**  
+- Integration with accounting or invoicing software depends on public APIs.
+
+d) **Parallel operation:**  
+- Supports multiple concurrent users in real time.
+
+e) **Audit functions:**  
+- Immutable logging of transactions and inventory changes.
+
+f) **Control functions:**  
+- Roles and permissions to restrict access to certain features.
+
+g) **Signal handshake protocols:**  
+- Not applicable, since no low-level physical communication protocols are used.
+
+h) **Quality requirements:**  
+- Minimum availability of 99%.  
+- User action response time < 2 seconds.
+
+i) **Criticality of the application:**  
+- Medium: affects business decisions but does not involve life-threatening risks.
+
+j) **Safety and security considerations:**  
+- HTTPS usage, encrypted passwords, and daily backups.
+
+k) **Physical/mental considerations:**  
+- Accessible interface, readable colors, and intuitive navigation to prevent visual and cognitive fatigue.
 
 
 ## 2. References
