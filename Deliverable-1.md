@@ -3,6 +3,31 @@
 
 ## 2. References
 
+1)Supporting or background information:
+This project aims to address the complexity of traditional POS systems by offering a streamlined and AI-assisted inventory management tool. The solution is particularly relevant for small businesses and local merchants who require:
+
+Low learning curve.
+
+Real-time stock tracking.
+
+AI recommendations for stock, pricing, and sales strategies.
+The idea is supported by studies showing that over 60% of small businesses avoid POS adoption due to cost and complexity (Source: Small Business Trends, 2023).
+
+2) Problem to be solved by the software
+Small and medium-sized merchants often lack affordable and simple tools to track inventory and sales. Manual management increases the risk of stock errors, expired products, and lost sales opportunities. This system will simplify these tasks while leveraging AI for better decision-making.
+
+3) Special packaging instructions
+
+The codebase must be delivered in a single GitHub repository in compliance with DCR-01.
+
+The Django project will be packaged with all dependencies listed in a requirements.txt file.
+
+For deployment, a Docker container will be provided with environment variables for database credentials and security keys.
+
+No proprietary or export-restricted software is included, ensuring compliance with DCR-03.
+
+Initial loading scripts for database setup will be included in /scripts/init_db.py.
+
 ## 3. Specific requirements
 ### 3.1. Functions
 - **FR-01**: If a new user wants to access the system, the system shall allow the user to register by providing an username, and password
