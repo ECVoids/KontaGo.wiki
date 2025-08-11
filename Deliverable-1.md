@@ -1,6 +1,6 @@
 # Deliverable 1: Project definition and Software Requirements Specification
 ## 1. Introduction
-###1.1. Product Perspective
+### 1.1. Product Perspective
 **General Overview:**
 KontaGo is a standalone web application designed for small merchants and entrepreneurs who need a simple way to manage sales, inventory, and finances. While it can operate independently, it can also integrate with external systems such as payment gateways, accounting software, or electronic invoicing modules.
 **Relationship to Larger System:**
@@ -29,7 +29,7 @@ g) Operations:
 h) Site adaptation requirements:
 •	Initial configuration for language, currency, and tax rate.
 
-###1.2.Product functions
+### 1.2.Product functions
 The system will provide:
 •	Inventory management with creation, editing, and deactivation of products.
 •	Sales recording and tracking.
@@ -41,7 +41,7 @@ The system will provide:
 •	Expense tracking with category classification.
 •	Supplier management and product association.
 
-###1.3. User characteristics
+### 1.3. User characteristics
 •	**Small merchants and entrepreneurs:**
 o	Education level: varies, mostly secondary or technical.
 o	Technical expertise: low to médium.
@@ -50,7 +50,7 @@ o	Require simple interfaces and usage guidance.
 o	Education level: technical or university degree.
 o	Technical expertise: medium (frequent use of spreadsheets and mobile apps).
 
-###1.4. Limitations
+### 1.4. Limitations
 a) Regulatory policies:
 •	Compliance with local tax regulations.
 b) Hardware limitations:
