@@ -182,7 +182,7 @@ We also identified research studies showing that food often sustains damage at v
 - **DCR-02**: The system shall be developed with Python and Django.
 - **DCR-03**: The system should use open-source software to avoid license costs.
 
-## 4. Video
+## 4. Video :[ Click here](https://youtu.be/3KZ4opInneQ?si=ahpH5sSFCWiEBwIw)
 
 ## 5. Project management
 ### Weekly 4:[ Click here](https://youtube.com/shorts/5MDiAAi4Gno?si=s9jOUyA_PycQLJEm)
