@@ -3,11 +3,13 @@
 ### 1.1. Product Perspective
 **General Overview:**
 KontaGo is a standalone web application designed for small merchants and entrepreneurs who need a simple way to manage sales, inventory, and finances. While it can operate independently, it can also integrate with external systems such as payment gateways, accounting software, or electronic invoicing modules.
+
 **Relationship to Larger System:**
 In a broader ecosystem, KontaGo can be part of a business management environment that includes:
-•	Electronic invoicing system 
-•	Payment gateways 
-•	E-commerce platforms 
+-Electronic invoicing system 
+-Payment gateways 
+-E-commerce platforms 
+
 **Interfaces:**
 a) System interfaces:
 •	API REST integration with payment gateways and electronic invoicing systems.
