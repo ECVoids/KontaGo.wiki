@@ -17,3 +17,7 @@
 - [Weekly 2](Weekly-2)
 - [Weekly 3](Weekly-3)
 - [Weekly 4](Weekly-4)
+- [Weekly 5](Weekly-5)
+- [Weekly 6](Weekly-6)
+- [Weekly 7](Weekly-7)
+- [Weekly 8](Weekly-8)
