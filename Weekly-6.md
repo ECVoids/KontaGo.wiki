@@ -36,3 +36,5 @@ None specifically, just time pressure.
 
 **What have you planned for this week?**  
 Take care of the data diagram and help with technical review.  
+
+---
