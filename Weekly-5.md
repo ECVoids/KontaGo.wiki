@@ -36,3 +36,5 @@ No specific issues, but we need to agree on how to split the work.
 
 **What have you planned for this week?**  
 Collaborate in planning the upcoming tasks.  
+
+---
