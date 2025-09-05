@@ -36,3 +36,5 @@ I had some difficulty normalizing data without losing clarity.
 
 **What have you planned for this week?**  
 Complete the deployment diagram and help validate the other diagrams.  
+
+---
