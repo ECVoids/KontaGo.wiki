@@ -5,6 +5,7 @@
 - [Domain Model](Domain-Model)
 - [Pitch Elevator](Pitch-Elevator)
 - [High Level Model](High-Level-Model)
+- [Deployment Diagram](Deployment-Diagram)
 
 
 ## Deliverables
