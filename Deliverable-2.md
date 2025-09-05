@@ -18,4 +18,20 @@ Each requirement in this section is already updated in the repository.
 ## 4. Video
 
 ## 5. Project management 
-Weekly meetings are now recorded in the repository, updated with Sprint 2.
+### Report Retrospective
+#### 1. What should we continue to do (best practices)?
+
+
+---
+
+#### 2. What should we start doing (process improvements)?
+
+
+---
+
+#### 3. What should we stop doing (process problems and bottlenecks)?
+
+
+---
+
+The class assignments are up to date in the wiki and can be found in the Homeworks section. Likewise, the details of the weekly meetings, including each member’s responses, are available in the Weeklys section of the wiki.
