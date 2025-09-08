@@ -31,17 +31,25 @@ Each requirement in this section is already updated in the repository.
 ## 5. Project management 
 ### Report Retrospective
 #### 1. What should we continue to do (best practices)?
-
+- Maintain local validation before pushing, which has reduced repository errors.  
+- Continue following the defined Django architecture (**apps separation, models, views, templates**) to keep the codebase organized.  
+- Keep holding short, focused sync meetings to ensure alignment.  
+- Continue documenting functionalities in the **README.md** and maintaining consistency in styles (color palette, button design, etc.).  
 
 ---
 
 #### 2. What should we start doing (process improvements)?
-
+- Progressively implement **automated tests** starting with the most critical cases (suppliers, inventory).  
+- Define a guide for **commit and branch naming conventions** to standardize the Git workflow.  
+- Add clearer and centralized user feedback messages for create/edit/delete actions, ensuring a consistent alert system.  
+- Preload **sample suppliers and products** to speed up development and validation.  
 
 ---
 
 #### 3. What should we stop doing (process problems and bottlenecks)?
-
+- Avoid confirmation messages stacking or repeating in forms (as happened in `supplier_entry`).  
+- Stop leaving small tasks untracked; mark them as “In Progress” or “Blocked” on the board so the team is aware.  
+- Avoid postponing minor usability improvements; address them within the sprint instead of accumulating them.  
 
 ---
 
