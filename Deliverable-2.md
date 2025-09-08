@@ -11,12 +11,15 @@
 ### 1.3. Data Model
 
 ## 2. Mockups
-### Home:
+### Home
 <img width="525" height="469" alt="image" src="https://github.com/user-attachments/assets/6fd4a268-063b-47e8-b2c0-8248593300fb" />
-### Inventory:
+
+### Inventory
 <img width="532" height="470" alt="image" src="https://github.com/user-attachments/assets/f4ab53d7-fef8-4f75-b848-4966d2150496" />
+
 ### Sales
 <img width="1057" height="579" alt="image" src="https://github.com/user-attachments/assets/834e2ad7-a3ba-4c8b-80d3-d222849ef8bc" />
+
 ###Suppliers
 <img width="525" height="471" alt="image" src="https://github.com/user-attachments/assets/21d5d093-786c-4362-96ae-44b2221e4d21" />
 
