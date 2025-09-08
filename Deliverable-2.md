@@ -10,6 +10,9 @@
 
 ### 1.3. Data Model
 
+<img width="1379" height="612" alt="image" src="https://github.com/user-attachments/assets/9c6edc67-adc4-4fae-9623-f41fc0ef4d94" />
+
+
 ## 2. Mockups
 ### Home
 <img width="525" height="469" alt="image" src="https://github.com/user-attachments/assets/6fd4a268-063b-47e8-b2c0-8248593300fb" />
