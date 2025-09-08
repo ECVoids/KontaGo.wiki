@@ -7,7 +7,7 @@
 - [High Level Model](High-Level-Model)
 - [Deployment Diagram](Deployment-Diagram)
 - [Component Diagram](Component-Diagram)
-
+- [Data Model](Data-Model)
 
 ## Deliverables
 - [Deliverable 1](Deliverable-1)
