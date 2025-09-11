@@ -30,6 +30,7 @@
 Each requirement in this section is already updated in the repository.
 
 ## 4. Video
+[Click aquí](https://youtu.be/w_3lrUW_Bas?si=H5QuSGc8u4SAV9Ja)
 
 ## 5. Project management 
 ### Report Retrospective
