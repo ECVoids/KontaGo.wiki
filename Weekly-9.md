@@ -36,4 +36,5 @@ Some redirections and form validations caused inconsistencies when combined with
 
 **What have you planned for this week?**  
 Fix validation issues and integrate authentication with the user interface.  
+
 ---
