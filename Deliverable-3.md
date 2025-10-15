@@ -2,7 +2,7 @@
 ## 1. Architecture & Data
 ### 1.1. Deployment Diagram
 
-![Untitled (1)](https://github.com/user-attachments/assets/a968021d-21d1-47af-8a0b-b2d97eede9df)
+![Untitled (1)](https://github.com/user-attachments/assets/d81a9349-5738-4cb2-a007-c412026df2bc)
 
 
 En esta versión del diagrama de despliegue se realizaron ajustes significativos para mejorar la precisión y la coherencia del modelo. Se incorporó explícitamente el nodo Client Mobile, reflejando la interacción desde dispositivos móviles mediante navegadores compatibles con HTML5, CSS3 y JavaScript. Además, se finalizó y confirmó la organización por componentes dentro del entorno Django, garantizando que cada módulo (Account, Inventory, Invoices y Analytics) quedara correctamente representado dentro del entorno de ejecución del servidor. Igualmente, se definió y consolidó la organización de la base de datos y sus modelos, especificando los esquemas y su relación con el componente de persistencia SQLite. También se agregó información del servidor, incluyendo el sistema operativo (Debian 12), el entorno de despliegue en GCP y los requerimientos de instalación. Finalmente, se corrigió el posicionamiento de los elementos principales —devices, database y execution environments— para cumplir con la notación estándar UML y reflejar con mayor precisión la arquitectura real del sistema desplegado.
