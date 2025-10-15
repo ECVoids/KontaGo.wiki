@@ -15,4 +15,9 @@ The system is structured around four main Django applications, each responsible 
 
 ### 1.3. Data Model
 
-<img width="1379" height="612" alt="image" src="https://github.com/user-attachments/assets/9c6edc67-adc4-4fae-9623-f41fc0ef4d94" />
+![Diagrama en blanco](https://github.com/user-attachments/assets/7b30ad4d-56bc-4606-8556-455acccf7a9b)
+
+The code and data models of each component were carefully reviewed to create the corresponding classes and accurately understand their relationships, since the previous version contained several errors in this regard. During this process, the cardinality of each relationship was also taken into account to ensure consistency and correctness in the data model.
+
+## 2. Corporate Image
+
