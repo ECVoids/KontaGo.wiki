@@ -100,4 +100,21 @@ This item is taken care of.
 ## 4. Video
 
 ## 5. Project Management
+### Report Retrospective
+#### 1. What should we continue to do (best practices)?
+We should continue prioritizing clear communication, solid planning, and consistent team verification. These practices have kept our workflow organized and reduced misunderstandings. By maintaining transparent discussions and checking progress together, we make sure every member is aligned with the team’s goals and deadlines.
+
+---
+
+#### 2. What should we start doing (process improvements)?
+We should start implementing short retrospective sessions after each major task or sprint. These quick check-ins would help us identify what worked well and what could be improved right away, rather than waiting until the end of the project. Additionally, introducing lightweight documentation habits could help new team members onboard faster and ensure knowledge doesn’t get lost over time.
+
+---
+
+#### 3. What should we stop doing (process problems and bottlenecks)?
+We should stop working in isolation and delaying feedback until the last moment. When we wait too long to review each other’s work, small issues can grow into major blockers. Instead, we should avoid long silences in communication and prevent overlapping efforts by sharing progress early and collaborating more continuously.
+
+---
+
+The class assignments are up to date in the wiki and can be found in the Homeworks section. Likewise, the details of the weekly meetings, including each member’s responses, are available in the Weeklys section of the wiki.
 
