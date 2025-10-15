@@ -36,4 +36,5 @@ Minor issues occurred while combining Bootstrap styling with Django template log
 
 **What have you planned for this week?**  
 Start helping with project structure refinement and documentation for component organization.  
+
 ---
