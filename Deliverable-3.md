@@ -98,7 +98,7 @@ The code and data models of each component were carefully reviewed to create the
 This item is taken care of.
 
 ## 4. Video
-[Click aquí]()
+[Click aquí](https://youtu.be/kaUKX6RJvEM)
 
 ## 5. Project Management
 ### Report Retrospective
