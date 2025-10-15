@@ -27,63 +27,63 @@ The code and data models of each component were carefully reviewed to create the
 "Inventario inteligente & Manager de finanzas"
 
 ### Color palette
-#f5f0e6 - Fondo principal de varias vistas
-#3e2723 - Texto principal, hover y encabezados
-#4b2e2e - Encabezados, botones y títulos
-#fffaf3 - Fondo de tarjetas y formularios
-#d9c7a6 - Bordes y acentos
-#f7efe2 - Fondo de formularios o filtros
-#6d4c41 - Botones secundarios y enlaces
-#5d4037 - Hover de botones secundarios
-#395f3a - Botón de reabastecimiento
-#a5473c - Botón de alertas
-#8d3c2b - Botón eliminar producto
-#6e2c1a - Hover eliminar producto
-#a97155 - Botones principales y enlaces
-#8b5e3c - Hover botones principales
-#fff3cd - Fondo alerta warning
-#d4edda - Fondo alerta success
-#155724 - Texto en alerta de éxito
-#f8d7da - Fondo alerta error
-#721c24 - Texto alerta de error
-#ffeeba - Borde alerta warning
-#c3e6cb - Borde alerta success
-#f5c6cb - Borde alerta error
-#856404 - Texto alerta warning
-#ccc - Bordes de inputs
-#fff - Texto, fondos y elementos neutros
-#5c3d2e - Texto principal en home e invoices
-#fdf6e3 - Fondo en home e invoices
-#d9a066 - Encabezado home e invoices
-#d17a22 - Botón proveedores y agregar fila
-#6a994e - Botón de facturas
-#fff8e7 - Fondo principal de tarjetas home
-#f1e0c5 - Fondo de pie de página y carrito
-#7b553c - Botón IA sugerencias ventas
-#5b4d40 - Botón IA gráficas
-rgba(169,113,85,.18) - Sombra al enfocar input
-rgba(0,0,0,.1) - Sombra de tarjetas
-rgba(169,113,85,.12) - Hover de link limpiar
-#4e342e - Texto secundario
-#9b8b7a - Placeholder inputs
+- `#f5f0e6` – Main background for several views  
+- `#3e2723` – Primary text, hover, and headers  
+- `#4b2e2e` – Headers, buttons, and titles  
+- `#fffaf3` – Background for cards and forms  
+- `#d9c7a6` – Borders and accent details  
+- `#f7efe2` – Background for forms or filters  
+- `#6d4c41` – Secondary buttons and links  
+- `#5d4037` – Hover state for secondary buttons  
+- `#395f3a` – Restock button  
+- `#a5473c` – Alert button  
+- `#8d3c2b` – Delete product button  
+- `#6e2c1a` – Hover state for delete button  
+- `#a97155` – Main buttons and links  
+- `#8b5e3c` – Hover state for main buttons  
+- `#fff3cd` – Warning alert background  
+- `#d4edda` – Success alert background  
+- `#155724` – Success alert text  
+- `#f8d7da` – Error alert background  
+- `#721c24` – Error alert text  
+- `#ffeeba` – Warning alert border  
+- `#c3e6cb` – Success alert border  
+- `#f5c6cb` – Error alert border  
+- `#856404` – Warning alert text  
+- `#ccc` – Input borders  
+- `#fff` – Text, backgrounds, and neutral elements  
+- `#5c3d2e` – Main text in home and invoices views  
+- `#fdf6e3` – Background in home and invoices views  
+- `#d9a066` – Header in home and invoices views  
+- `#d17a22` – Supplier button and add-row button  
+- `#6a994e` – Invoice button  
+- `#fff8e7` – Main background for home cards  
+- `#f1e0c5` – Footer and cart background  
+- `#7b553c` – AI sales suggestion button  
+- `#5b4d40` – AI graphs button  
+- `rgba(169,113,85,.18)` – Input focus shadow  
+- `rgba(0,0,0,.1)` – Card shadow  
+- `rgba(169,113,85,.12)` – Hover state for “clear” links  
+- `#4e342e` – Secondary text  
+- `#9b8b7a` – Input placeholder text    
 
 ### Other elements
-📊 - Título de análisis de ventas y botón a gráficas
-⬅ - Enlaces de volver a inventario o inicio
-🔄 - Recomendaciones de reabastecimiento
-💡 - Sugerencias de venta inteligente
-⚠️ - Análisis de inventario lento
-📦 - Ver inventario
-🏢 - Ver proveedores
-🧾 - Manejo de facturas / registrar factura
-➕ - Crear producto / añadir unidad / agregar producto
-📄 - Exportar PDF buscador
-💰 - Sugerencia de ventas (IA)
-🤖 - Reabastecimiento (IA)
-🗑 - Eliminar producto
-📋 - Sugerencias de almacenamiento
-🛒 - Carrito
-📜 - Ver facturas registradas
+- 📊 – Sales analysis title and button for charts  
+- ⬅ – Links to return to inventory or home  
+- 🔄 – Restock recommendations  
+- 💡 – Smart sales suggestions  
+- ⚠️ – Slow inventory analysis  
+- 📦 – View inventory  
+- 🏢 – View suppliers  
+- 🧾 – Invoice management / register invoice  
+- ➕ – Create product / add unit / add item  
+- 📄 – Export PDF from search  
+- 💰 – Sales suggestion (AI)  
+- 🤖 – Restocking (AI)  
+- 🗑 – Delete product  
+- 📋 – Storage suggestions  
+- 🛒 – Shopping cart  
+- 📜 – View registered invoices  
 
 ### Interface Screenshots
 <img width="1348" height="585" alt="image" src="https://github.com/user-attachments/assets/286a04d9-6ec1-4341-a98d-8d1b74140667" />
