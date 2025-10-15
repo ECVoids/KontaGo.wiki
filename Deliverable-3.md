@@ -20,4 +20,14 @@ The system is structured around four main Django applications, each responsible 
 The code and data models of each component were carefully reviewed to create the corresponding classes and accurately understand their relationships, since the previous version contained several errors in this regard. During this process, the cardinality of each relationship was also taken into account to ensure consistency and correctness in the data model.
 
 ## 2. Corporate Image
+### Logo
+![KontaGoLogo](https://github.com/user-attachments/assets/ad69db26-b8bf-4137-be63-fa0e0e613873)
+
+
+### Slogan
+
+
+### Color palette
+### Other elements
+### Interface Screenchots
 
