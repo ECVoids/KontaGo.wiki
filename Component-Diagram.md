@@ -1,2 +1,2 @@
 # Component Diagram 
-<img width="1134" height="605" alt="image" src="https://github.com/user-attachments/assets/49afbb06-5f11-4414-9de5-733117fb11eb" />
+![Untitled (2)](https://github.com/user-attachments/assets/9f975967-c65e-436d-b9e6-d6c28e7f493f)
