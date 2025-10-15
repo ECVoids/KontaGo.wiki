@@ -36,4 +36,5 @@ Some adjustments were necessary to align the login logic with the deployment con
 
 **What have you planned for this week?**  
 Support in overall testing and ensure the system is stable for the final review.  
+
 ---
